@@ -1,11 +1,56 @@
-{
+{   
+    //Иконки
     "workbench.iconTheme": "material-icon-theme",
+    //Сторона отображение панели файлов
     "workbench.sideBar.location": "right",
-    "chat.agent.enabled": false,
+    //Размер шрифта
     "editor.fontSize": 22,
+    //Шрифт
     "editor.fontFamily": "'Monaspace Krypton', monospace",
-    "workbench.colorTheme": "Tokyo Night",
-    "editor.unicodeHighlight.ambiguousCharacters": false,
-    //Terminal
+    //Тема
+    "workbench.colorTheme": "soft sight",
+    //Размер шрифта в терминале
     "terminal.integrated.fontSize": 20,
+    //Предупреждения 'Доверяете ли вы автору этой папки'
+    "security.workspace.trust.enabled": false,
+    //Стартовая страница 'welcom'
+    "workbench.startupEditor": "none",
+    //Визуальные подсказки git
+    "git.blame.editorDecoration.enabled": true,
+    //Подсветка подозриттельных символов
+    "editor.unicodeHighlight.ambiguousCharacters": false,
+
+    "editor.parameterHints.enabled": false,
+    "chat.disableAIFeatures": true,
+"chat.commandCenter.enabled": false,
+"chat.agentsControl.enabled": false,
+"explorer.fileNesting.patterns": {
+    "*.ts": "${capture}.js",
+    "*.js": "${capture}.js.map, ${capture}.min.js, ${capture}.d.ts",
+    "*.jsx": "${capture}.js",
+    "*.tsx": "${capture}.ts",
+    "tsconfig.json": "tsconfig.*.json",
+    "package.json": "package-lock.json, yarn.lock, pnpm-lock.yaml, bun.lockb, bun.lock",
+    "*.csproj": "${capture}.csproj.user",
+    "*.resx": "${capture}.Designer.cs",
+    "*.settings": "${capture}.Designer.cs",
+    "*.cs": "${capture}.designer.cs,${capture}.g.cs,${capture}.generated.cs,${capture}.run.json,${capture}.settings.json,${capture}.settings.*.json",
+    "*.json": "${capture}.Development.json",
+    "*.cshtml": "${capture}.cshtml.cs,${capture}.cshtml.css",
+    "*.razor": "${capture}.razor.cs,${capture}.razor.css",
+    "*.xaml": "${capture}.xaml.cs",
+    "*.sqlite": "${capture}.${extname}-*",
+    "*.db": "${capture}.${extname}-*",
+    "*.sqlite3": "${capture}.${extname}-*",
+    "*.db3": "${capture}.${extname}-*",
+    "*.sdb": "${capture}.${extname}-*",
+    "*.s3db": "${capture}.${extname}-*"
+},
+"files.associations": {
+    "*.java": "java"
+},
+"redhat.telemetry.enabled": true,
+"material-icon-theme.opacity": 1,
+"terminal.integrated.initialHint": false
+
 }
